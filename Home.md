@@ -1,13 +1,14 @@
-App Run# ner 
+AppRunner 
 
-App Runner lets you run an application and send arguments to the application using a settings text file
+AppRunner lets you run an application and send arguments to the application using a settings text file
 
-How to##  use
+How to use
 
 The setting file includes 3 parameters:
-ExeFile – The name of the .exe file you want to run (e.g. MyApp.exe)
-WorkingDir – The path to the exe file (e.g C:\Temp\)
-CommandLineArgs – Argument you would like to send to the application (e.g /ini=c:\temp\Myini.ini)
-You can also create a shortcut and specify the command line argument in the short cut
 
-The ExeFile and the WorkingDir parameters are mandatory.
+    ExeFile – The name of the .exe file you want to run (e.g. MyApp.exe)
+    WorkingDir – The path to the exe file (e.g C:\Temp\)
+    CommandLineArgs – Argument you would like to send to the application (e.g /ini=c:\temp\Myini.ini)
+You can also create a shortcut and specify the command line argument in the shortcut
+
+Notice that the ExeFile and the WorkingDir parameters are mandatory.
