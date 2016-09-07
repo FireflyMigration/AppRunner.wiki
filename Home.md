@@ -1,6 +1,6 @@
 AppRunner 
 
-AppRunner lets you run an application and send arguments to it using a settings text file
+AppRunner lets you run an application and send arguments to it using a settings text file named AppRunner.settings (You should create it)
 
 The setting file includes 3 parameters:
 
